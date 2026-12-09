@@ -11,6 +11,8 @@ when you need them. Shell examples use POSIX syntax and run from the checkout un
 
 ## Task guides
 
+- [Video prototype production](guides/video-prototypes.md) covers original animation and review.
+- [December production log](production/2026-12-09-video-prototypes.md) records the six new cuts.
 - [Rendering and stream analysis](guides/rendering.md): timestamps, layouts, captions and ranking.
 - [Native publishing](guides/native-publishing.md): your own YouTube/Meta apps without an intermediary.
 - [Multi-platform API publishing](guides/social-api.md): account connections, upload and receipts.
