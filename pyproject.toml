@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 authors = [{name = "Zunara Studio contributors"}]
-dependencies = ["filelock>=3.18", "platformdirs>=4.3", "numpy>=2.0", "soundfile>=0.13", "requests>=2.32.4"]
+dependencies = ["filelock>=4.3.0", "platformdirs>=4.3", "numpy>=2.0", "soundfile>=0.13", "requests>=2.32.4"]
 
 [project.optional-dependencies]
 downloads = ["yt-dlp>=2025.3.31"]
