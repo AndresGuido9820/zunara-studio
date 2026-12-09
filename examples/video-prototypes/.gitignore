@@ -1,0 +1,7 @@
+/exports/
+chrome-profile-*/
+/*.png
+/paper-and-3d/*.png
+/illustrated-signal/*.png
+/paper-and-3d/vendor/
+/paper-and-3d/lib/

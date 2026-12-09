@@ -1,0 +1,10 @@
+{
+  ".": {
+    "seconds": 16,
+    "outputs": {
+      "gravedad": "01_gravedad_de_las_palabras.mp4",
+      "manta": "02_la_tinta_aprendio_a_nadar.mp4",
+      "eco": "03_el_eco_dibuja_la_noche.mp4"
+    }
+  }
+}
