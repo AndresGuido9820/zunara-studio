@@ -1,0 +1,23 @@
+{
+  ".": {
+    "seconds": 16,
+    "outputs": {
+      "gravedad": "01_gravedad_de_las_palabras.mp4",
+      "manta": "02_la_tinta_aprendio_a_nadar.mp4",
+      "eco": "03_el_eco_dibuja_la_noche.mp4"
+    }
+  },
+  "paper-and-3d": {
+    "seconds": 20,
+    "outputs": {
+      "faro": "04_el_faro_de_papel.mp4",
+      "senal": "05_la_primera_senal.mp4"
+    }
+  },
+  "illustrated-signal": {
+    "seconds": 30,
+    "outputs": {
+      "senal_ilustrada": "05_la_primera_senal_v2_ilustrada.mp4"
+    }
+  }
+}

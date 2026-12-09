@@ -4,6 +4,8 @@ Claude Code, Codex and other command-running agents use the same CLI as a person
 needs no agent-provider SDK or language-model API key. There is no bundled MCP server, hosted API or
 graphical editor. The agent arranges commands; Zunara renders, records queue state and exports.
 
+For original video production, see the [prototype guide](video-prototypes.md).
+
 ## Run from any directory
 
 After installation with the required extras, use the checkout's environment without re-syncing:

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><title>Zunara · pruebas de animación</title>
+<style>
+@font-face{font-family:News;src:url(fonts/Newsreader.ttf);font-weight:200 800}
+@font-face{font-family:News;src:url(fonts/Newsreader-Italic.ttf);font-style:italic;font-weight:200 800}
+@font-face{font-family:JBM;src:url(fonts/JetBrainsMono.ttf);font-weight:100 800}
+body{margin:0;background:#000} canvas{display:block}
+</style>
+<canvas width="720" height="1280"></canvas>
+<script src="worlds.js"></script>
+<script>
+window.ready = Promise.all([document.fonts.load('500 50px News'),document.fonts.load('italic 500 50px News'),document.fonts.load('500 50px JBM')]);
+const chosen = new URLSearchParams(location.search).get('scene');
+window.renderFrame = t => {
+  g.setTransform(2/3,0,0,2/3,0,0);
+  ({gravedad,manta})[chosen](t);
+};
+</script>
+</html>

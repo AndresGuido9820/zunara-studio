@@ -5,3 +5,6 @@ making commits or opening PRs. Use the repository's PR template and address revi
 Run the relevant checks from docs/testing.md. Do not publish videos or authorize platform access
 as part of tests. Do not read or commit credentials, private footage or local workspace data.
 Keep changes focused and preserve original user workspaces. New behavior needs a regression test.
+
+For original video prototypes, follow the [Zunara video skill](.agents/skills/zunara-video-prototypes/SKILL.md)
+and the [production guide](docs/guides/video-prototypes.md).
